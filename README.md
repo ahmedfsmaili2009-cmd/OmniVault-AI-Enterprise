@@ -1,34 +1,58 @@
-# OmniVault AI Enterprise
+# OmniVault-AI-Enterprise
 
-## Overview & Primary Purpose
-OmniVault AI Enterprise is a real-time endpoint data protection and surveillance system. Its primary function is to allow users to place highly sensitive files and directories under continuous, automated monitoring. Once data is secured within the system's watch-list, the underlying engine actively defends these specific assets against unauthorized access, tampering, data exfiltration, and modern cyber threats.
+Modular Python endpoint monitoring prototype combining real-time File Integrity Monitoring (FIM), local shadow-copy rollback, mutual watchdog supervision, and AI-assisted event triage.
 
-## Project Background
-This project is the result of months of intensive, self-directed learning in cybersecurity, software development, and artificial intelligence. Instead of relying solely on theoretical courses, I focused on building a practical, enterprise-grade utility designed to actively defend against backdoors, ransomware, and zero-day exploits.
+**Portfolio & Live Showcase:** [ahmed-smail.me](https://ahmed-smail.me)
 
-As I began preparing my university and scholarship applications, I realized the need to formally document these self-taught skills. Consequently, I executed a focused "documentation sprint," completing the final assessments for several recognized certifications to officially validate the practical knowledge I had already integrated into this repository.
+---
 
-## Core Features
-* Real-Time File Surveillance: Enables users to designate specific sensitive files and folders for continuous, 24/7 monitoring and protection.
-* Multi-Layer Threat Guard: Detects and terminates reverse-shells, C2 communications, and zero-day payloads in real-time before they can reach the monitored files.
-* In-Place Cryptographic Lockdown: Encrypts protected files in place (AES-256) during an attack, ensuring no plaintext data is left exposed on the disk.
-* AI Security Copilot: Uses large language models to autonomously analyze forensic logs, evaluate behavioral patterns, and generate security posture reports.
-* Watchdog Controller: Employs a dual-process heartbeat architecture to prevent unauthorized termination of the security program.
-* Automated Penetration Testing: Includes a 10-pass automated live penetration testing script to continuously audit the system's defenses.
+## Overview
 
-## Academic Certifications
-This system serves as the practical implementation of the concepts covered in the following official certifications:
+`OmniVault-AI-Enterprise` places sensitive directories under active local observation. When anomalous modification, ransomware-style entropy shifts, or suspect behavior occurs on watched assets, the monitoring loop triggers automated in-place locking, shadow-copy recovery, forensic event logging, and optional Groq Cloud LLM incident summarization.
 
-1. IBM Ethical Hacking & Incident Response
-   Validates the implementation of the anti-backdoor protocols, live attack simulators, and incident response mechanisms used in this project.
-   [View IBM Certificate](./Certificates/IBM_Ethical_Hacking_Capstone.pdf)
+---
 
-2. Prompt Engineering for ChatGPT (Vanderbilt University)
-   Validates the prompt architecture and AI integration used to analyze forensic telemetry and compute real-time threat risk scores.
-   [View Vanderbilt Certificate](./Certificates/Vanderbilt_Prompt_Engineering.pdf)
+## Key Features
 
-## Technology Stack
-* Language: Python 3 (Threading, Socket & Subprocess Management)
-* Security: Cryptography library (Fernet, PBKDF2-HMAC-SHA256, AES-GCM)
-* AI Integration: Groq API / LLM Prompting
-* Interface: CustomTkinter
+- **4-Tab Command Center GUI:** Built around Dashboard radar telemetry, Protected Vault drag-and-drop list, Groq AI Copilot Q&A, and Settings / Defense Controls (`main.py`).
+- **Real-Time FIM & DLP Engine (`fim_dlp_engine.py`):** Continuously monitors designated paths and isolates unauthorized changes.
+- **Cryptographic Locking & Core (`security_core.py`):** In-place authenticated encryption and key-derivation primitives (`PBKDF2-HMAC-SHA256`, `AES-GCM` / `Fernet`) using dedicated file magic headers.
+- **Mutual Watchdog Supervision (`watchdog_guard.py`):** Tracks process heartbeat continuity across watcher threads/subprocesses.
+- **Forensic Audit & Self-Test Suite (`forensic_engine.py`, `redteam_audit_and_pentest.py`):** Structured local event capture alongside automated defense validation scripts.
+
+---
+
+## Architecture & Module Breakdown
+
+| Module | Responsibility |
+| :--- | :--- |
+| `main.py` | CustomTkinter command center interface and thread-safe `_ui_queue` coordinator |
+| `fim_dlp_engine.py` | Real-time File Integrity Monitoring, behavioral heuristics, and DLP enforcement |
+| `security_core.py` | Cryptographic locking (`LOCKED_FILE_MAGIC_HEADER`), hashing, and key management |
+| `forensic_engine.py` | Structured incident telemetry capture and local shadow/recovery ledger |
+| `watchdog_guard.py` | `MutualWatchdogController` process health and anti-tamper heartbeat loop |
+| `ai_and_notifiers.py` | `NotificationOrchestrator` and Groq API log analysis integration |
+| `config_and_i18n.py` | Configuration state, defense shield toggles, and string localization |
+| `redteam_audit_and_pentest.py` | Automated local defense verification and attack-simulation checks |
+
+---
+
+## Dependencies & Setup
+
+Inspect `requirements.txt` and configure your environment (note: `main.py` expects an environment/asset setup via local runtime modules):
+
+```bash
+git clone https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise.git
+cd OmniVault-AI-Enterprise
+pip install -r requirements.txt
+```
+
+*Requires a user-supplied Groq API key inside application settings for optional cloud LLM log summaries.*
+
+---
+
+## Academic Verification
+
+- **IBM Ethical Hacking & Incident Response:** [View Official Certificate](./Certificates/IBM_Ethical_Hacking_Capstone.pdf)
+- **Vanderbilt University — Prompt Engineering for ChatGPT:** [View Official Certificate](./Certificates/Vanderbilt_Prompt_Engineering.pdf)
+- **Full Portfolio Context:** [https://ahmed-smail.me](https://ahmed-smail.me)
