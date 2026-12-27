@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OmniVault-AI-Enterprise — Prototype de surveillance · Intégrité des fichiers | Ahmed Smaili</title>
-  <meta name="description" content="Prototype Python modulaire combinant surveillance d’intégrité (FIM), restauration locale, watchdog et résumés cloud optionnels.">
+  <meta name="theme-color" id="meta-theme-color" content="#FAF8F5">
+  <title>OmniVault-AI-Enterprise — Ahmed Smaili</title>
+  <meta name="description" content="Prototype Python modulaire combinant FIM local, restauration, watchdog et résumés cloud optionnels.">
   <meta name="author" content="Ahmed Smaili">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/">
@@ -12,123 +13,225 @@
   <link rel="alternate" hreflang="ar" href="https://ahmed-smail.me/OmniVault-AI-Enterprise/ar/">
   <link rel="alternate" hreflang="fr" href="https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/">
   <link rel="alternate" hreflang="x-default" href="https://ahmed-smail.me/OmniVault-AI-Enterprise/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/">
   <meta property="og:title" content="OmniVault-AI-Enterprise — Ahmed Smaili">
-  <meta property="og:description" content="Prototype Python modulaire combinant surveillance d’intégrité (FIM), restauration locale, watchdog et résumés cloud optionnels.">
+  <meta property="og:description" content="Prototype Python modulaire combinant FIM local, restauration, watchdog et résumés cloud optionnels.">
   <meta property="og:image" content="https://ahmed-smail.me/OmniVault-AI-Enterprise/assets/omnivault-ai.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OmniVault-AI-Enterprise — Ahmed Smaili">
-  <meta name="twitter:description" content="Prototype Python modulaire combinant surveillance d’intégrité (FIM), restauration locale, watchdog et résumés cloud optionnels.">
+  <meta name="twitter:description" content="Prototype Python modulaire combinant FIM local, restauration, watchdog et résumés cloud optionnels.">
   <meta name="twitter:image" content="https://ahmed-smail.me/OmniVault-AI-Enterprise/assets/omnivault-ai.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Noto+Naskh+Arabic:wght@600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "OmniVault-AI-Enterprise", "description": "Prototype Python modulaire combinant surveillance d’intégrité (FIM), restauration locale, watchdog et résumés cloud optionnels.", "url": "https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise", "inLanguage": "fr", "programmingLanguage": "Python", "author": {"@type": "Person", "@id": "https://ahmed-smail.me/#person", "name": "Ahmed Smaili", "alternateName": "احمد بن فتحي اسماعلي", "url": "https://ahmed-smail.me/", "sameAs": ["https://github.com/ahmedfsmaili2009-cmd", "https://www.linkedin.com/in/ahmedsmaili09/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "OmniVault-AI-Enterprise", "description": "Prototype Python modulaire combinant FIM local, restauration, watchdog et résumés cloud optionnels.", "url": "https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise", "inLanguage": "fr", "programmingLanguage": "Python", "author": {"@type": "Person", "@id": "https://ahmed-smail.me/#person", "name": "Ahmed Smaili", "alternateName": "احمد بن فتحي اسماعلي", "url": "https://ahmed-smail.me/", "sameAs": ["https://github.com/ahmedfsmaili2009-cmd", "https://www.linkedin.com/in/ahmedsmaili09/"]}}</script>
+  <noscript><style>.reveal-item{opacity:1!important;transform:none!important}#nav-toggle,#theme-toggle{display:none!important}</style></noscript>
 </head>
 <body>
-  <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 
   <div class="owner-banner" role="region" aria-label="Author note">
-    <div class="container owner-banner-inner">
-      <span class="owner-banner-mark" dir="ltr">AS<span>.</span></span>
+    <div class="owner-banner-inner">
+      <span class="owner-banner-mark" aria-hidden="true" dir="ltr">AS<span>.</span></span>
       <span class="owner-banner-text">Bonjour, je m’appelle Ahmed. Voici l’un de mes projets.</span>
       <a class="owner-banner-link" href="https://ahmed-smail.me/fr/">Voir mon portfolio</a>
     </div>
   </div>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="./"><span class="brand-mark" dir="ltr">AS<span>.</span></span> <span class="ltr">OmniVault-AI-Enterprise</span></a>
-      <div class="header-controls">
-        <nav class="lang-nav" aria-label="Language">
-          <a class="lang-link" href="../">EN</a>
-          <a class="lang-link" href="../ar/">AR</a>
-          <a class="lang-link" href="../fr/" aria-current="page">FR</a>
-        </nav>
-        <button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a class="brand-logo" href="#hero">
+        <span class="brand-monogram" aria-hidden="true" dir="ltr">AS<span>.</span></span>
+        <span class="brand-text-wrap">
+          <span class="brand-name ltr-iso">OmniVault-AI-Enterprise</span>
+          <span class="brand-sub">SURVEILLANCE LOCALE · FIM</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#overview"><span class="nav-num">01</span>Objectif</a></li>
+          <li><a class="nav-link" href="#arch"><span class="nav-num">02</span>Modules</a></li>
+          <li><a class="nav-link" href="#boundary"><span class="nav-num">03</span>Local vs Cloud</a></li>
+          <li><a class="nav-link" href="#limits"><span class="nav-num">04</span>Limites</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <details class="languages">
+          <summary class="btn-theme-toggle" title="Langue" aria-label="Langue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse><path d="M2.5 12h19"></path></svg>
+          </summary>
+          <div class="language-list">
+            <a href="../" hreflang="en">Anglais</a>
+            <a href="../ar/" hreflang="ar">Arabe</a>
+            <a href="./" hreflang="fr" aria-current="page">Français</a>
+          </div>
+        </details>
+        <button type="button" class="btn-theme-toggle" id="theme-toggle" aria-label="Changer le thème" aria-pressed="false" title="Changer le thème">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" href="https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise" target="_blank" rel="noopener noreferrer">GitHub <span class="ext-arrow" aria-hidden="true">↗</span></a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Afficher le menu">
+          <span class="sr-only">Afficher le menu</span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow">Prototype de surveillance · Intégrité des fichiers</span>
-        <h1 class="ltr">OmniVault-AI-Enterprise</h1>
-        <p class="lead">Surveille des dossiers locaux, journalise les événements, permet une restauration locale et propose en option des résumés via Groq Cloud LLM.</p>
-        <div class="cta-row">
-          
-          <a class="btn btn-primary" href="https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub</a>
-          <a class="btn btn-secondary" href="https://ahmed-smail.me/fr/">Voir mon portfolio</a>
+  <div class="ambient-geometry" id="ambient-geometry" aria-hidden="true"><canvas id="ambient-canvas" aria-hidden="true"></canvas></div>
+
+  <main id="main-content">
+    <section class="hero-section" id="hero">
+      <div class="hero-blueprint-bg" id="hero-blueprint-bg" aria-hidden="true"><canvas id="contours" aria-hidden="true"></canvas></div>
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <span class="project-hero-lead-eyebrow">INTÉGRITÉ DES FICHIERS · PROTOTYPE</span>
+            <h1 class="project-hero-title">OmniVault-AI-Enterprise</h1>
+            <blockquote class="hero-bio-callout"><p>Surveille des dossiers locaux, conserve des copies de restauration, suit les processus via un watchdog et propose des résumés Groq Cloud LLM en option.</p></blockquote>
+            <div class="hero-actions"><a class="btn btn-primary" href="https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise" target="_blank" rel="noopener noreferrer">Code sur GitHub <span class="ext-arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+          <aside class="hero-aside" aria-label="OmniVault-AI-Enterprise interface">
+            <button type="button" class="hero-showcase-frame" data-shot-index="0" aria-label="Agrandir la capture · OmniVault-AI-Enterprise">
+              <div class="window-chrome">
+                <span class="window-dots" aria-hidden="true"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span></span>
+                <span class="window-filename" dir="ltr">main.py</span>
+                <span class="window-inspect">Agrandir la capture ↗</span>
+              </div>
+              <div class="window-viewport">
+                <img src="../assets/omnivault-ai.png" alt="Interface de surveillance locale à quatre onglets avec télémétrie et résumés optionnels." width="1366" height="720">
+              </div>
+              <div class="hero-showcase-caption">Interface de surveillance locale à quatre onglets avec télémétrie et résumés optionnels.</div>
+            </button>
+          </aside>
         </div>
-        <figure class="hero-shot">
-          <img src="../assets/omnivault-ai.png" alt="Interface de surveillance à quatre onglets affichant télémétrie et contrôles locaux." width="1366" height="720">
-          <figcaption>Interface de surveillance à quatre onglets affichant télémétrie et contrôles locaux.</figcaption>
-        </figure>
+
+        <div class="v4-stats-row">
+          <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">4 onglets</span></div><h3 class="metric-label">Interface</h3><p class="metric-desc">Tableau de bord, coffre, assistant IA et réglages.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">6+</span></div><h3 class="metric-label">Modules Python</h3><p class="metric-desc">FIM, crypto, journalisation et watchdog séparés.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">Local</span></div><h3 class="metric-label">Noyau</h3><p class="metric-desc">Surveillance et restauration sans clé cloud.</p></div>
+                <div class="metric-card bento-tile reveal-item"><div class="metric-top"><span class="metric-number ltr-iso">Optionnel</span></div><h3 class="metric-label">Groq Cloud</h3><p class="metric-desc">Requiert une clé API fournie par l’utilisateur.</p></div>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ov-h">
-      <div class="container">
-        <h2 id="ov-h">Ce que fait l’application</h2>
-        <div class="grid-2"><div class="card"><h3>Interface à 4 onglets</h3><p>Réunit télémétrie, chemins protégés, assistant Groq optionnel et paramètres dans main.py.</p></div>
-<div class="card"><h3>Moteur FIM et crypto</h3><p>Gère la détection dans fim_dlp_engine.py et le verrouillage PBKDF2-HMAC-SHA256 / AES-GCM ou Fernet dans security_core.py.</p></div>
-<div class="card"><h3>Watchdog et journalisation</h3><p>Suit l’état des processus dans watchdog_guard.py et consigne les événements dans forensic_engine.py.</p></div>
-<div class="card"><h3>IA cloud optionnelle</h3><p>Les résumés LLM nécessitent une clé API Groq fournie par l’utilisateur ; la surveillance locale fonctionne indépendamment.</p></div></div>
-      </div>
-    </section>
-
-    
-    
-
-    <section class="section" aria-labelledby="st-h">
-      <div class="container">
-        <h2 id="st-h">Architecture et fichiers</h2>
-        <div class="table-wrap" role="region" aria-label="Architecture et fichiers" tabindex="0">
-          <table>
-            <thead><tr><th>Module / fichier</th><th>Rôle</th></tr></thead>
-            <tbody><tr><td><code>main.py</code></td><td>Interface CustomTkinter et file _ui_queue.</td></tr>
-<tr><td><code>fim_dlp_engine.py</code></td><td>Surveillance d’intégrité et contrôles locaux.</td></tr>
-<tr><td><code>security_core.py</code></td><td>Primitives cryptographiques et hachage.</td></tr>
-<tr><td><code>forensic_engine.py / watchdog_guard.py</code></td><td>Journal d’événements, restauration locale et heartbeat.</td></tr>
-<tr><td><code>ai_and_notifiers.py</code></td><td>Intégration optionnelle Groq API et alertes.</td></tr>
-<tr><td><code>redteam_audit_and_pentest.py</code></td><td>Scripts locaux de simulation et d’auto-test.</td></tr></tbody>
-          </table>
+    <div class="dossier-shell" id="dossier-shell">
+      <aside class="dossier-index-rail" id="dossier-index-rail" aria-label="Section index">
+        <div class="rail-sticky-inner">
+          <div class="rail-header">
+            <span class="rail-kicker">INDEX DU PROJET</span>
+            <span class="rail-cohort">2027</span>
+          </div>
+          <nav class="rail-nav" aria-label="Sections">
+            <span class="rail-track" aria-hidden="true"><span class="rail-progress-fill" id="rail-progress-fill"></span></span>
+            <ul class="rail-list">
+              <li><a class="rail-link is-active" href="#overview" data-rail-target="overview"><span class="rail-num">01</span><span class="rail-text">Objectif</span></a></li>
+              <li><a class="rail-link" href="#arch" data-rail-target="arch"><span class="rail-num">02</span><span class="rail-text">Modules</span></a></li>
+              <li><a class="rail-link" href="#boundary" data-rail-target="boundary"><span class="rail-num">03</span><span class="rail-text">Local vs Cloud</span></a></li>
+              <li><a class="rail-link" href="#limits" data-rail-target="limits"><span class="rail-num">04</span><span class="rail-text">Limites</span></a></li>
+            </ul>
+          </nav>
+          <div class="rail-footer-meta"><span dir="ltr">ahmed-smail.me</span></div>
         </div>
-        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">Exécution locale</h3>
-        <pre><code>git clone https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise.git
+      </aside>
+      <div class="dossier-main-column">
+        <section class="section" id="overview" data-section-index="01"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">01</span><span class="section-tag">OBJECTIF</span></div><h2 class="section-title">Comparer les alertes avec les <em>copies de restauration</em></h2><p class="section-desc">Prototype de laboratoire étudiant la détection de modification, le verrouillage local et la journalisation.</p></div><div class="v4-grid-3"><article class="v4-card reveal-item"><span class="v4-card-kicker">FIM TEMPS RÉEL</span><h3>Contrôle des chemins</h3><p>Surveille les dossiers dans fim_dlp_engine.py.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">VERROUILLAGE</span><h3>Primitives authentifiées</h3><p>Utilise security_core.py (PBKDF2-HMAC-SHA256, AES-GCM/Fernet).</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">WATCHDOG</span><h3>Continuité</h3><p>watchdog_guard.py suit l’état des processus.</p></article></div></div></section><section class="section" id="arch" data-section-index="02"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">02</span><span class="section-tag">MODULES</span></div><h2 class="section-title">Responsabilités séparées en <em>Python</em></h2><p class="section-desc">Chaque module reste isolé et synchronisé par une file d’interface thread-safe.</p></div><div class="v4-table-wrap reveal-item"><table class="v4-table"><thead><tr><th>Fichier / module</th><th>Rôle</th></tr></thead><tbody><tr><td><code>main.py</code></td><td>Interface CustomTkinter et file _ui_queue.</td></tr>
+<tr><td><code>fim_dlp_engine.py</code></td><td>Surveillance d’intégrité et contrôles.</td></tr>
+<tr><td><code>security_core.py</code></td><td>Verrouillage cryptographique et hachage.</td></tr>
+<tr><td><code>forensic_engine.py</code></td><td>Journal local et copies de restauration.</td></tr>
+<tr><td><code>watchdog_guard.py</code></td><td>Boucle MutualWatchdogController.</td></tr>
+<tr><td><code>ai_and_notifiers.py</code></td><td>Alertes et intégration Groq optionnelle.</td></tr>
+<tr><td><code>redteam_audit_and_pentest.py</code></td><td>Scripts locaux de simulation.</td></tr></tbody></table></div><div class="v4-code-wrap reveal-item"><div class="v4-code-bar"><span>Exécution locale</span><span>shell</span></div><pre><code>git clone https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise.git
 cd OmniVault-AI-Enterprise
-pip install -r requirements.txt</code></pre>
+pip install -r requirements.txt</code></pre></div></div></section><section class="section" id="boundary" data-section-index="03"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">03</span><span class="section-tag">FRONTIÈRE RÉSEAU</span></div><h2 class="section-title">Traitement local vs <em>cloud optionnel</em></h2><p class="section-desc">La frontière réseau reste explicite pour protéger les journaux sensibles.</p></div><div class="v4-grid-2"><article class="v4-card reveal-item"><span class="v4-card-kicker">LOCAL</span><h3>Surveillance et restauration</h3><p>Détection, hachage, copies locales et chiffrement restent sur le poste.</p></article>
+<article class="v4-card reveal-item"><span class="v4-card-kicker">CLOUD OPTIONNEL</span><h3>Résumés Groq</h3><p>Désactivé sans clé API. Ne transmettre que des journaux anonymisés.</p></article></div></div></section><section class="section" id="limits" data-section-index="04"><div class="container"><div class="section-header"><div class="section-eyebrow"><span class="section-num">04</span><span class="section-tag">LIMITES &amp; FORMATION</span></div><h2 class="section-title">Précautions & <em>cours liés</em></h2></div><article class="v4-card reveal-item"><ul><li>Prototype éducatif local ; ni défense zero-day certifiée ni EDR de production.</li>
+<li>Les temps de restauration reflètent des tests locaux, pas une garantie.</li>
+<li>Groq Cloud envoie les textes vers un service externe lorsqu’une clé est saisie.</li></ul></article><div class="v4-cred-note reveal-item"><span>Lié à IBM Ethical Hacking Capstone (S28NVY6TGS2Z) et Vanderbilt Prompt Engineering (V2WOAOUV7Z0G).</span><a href="https://coursera.org/verify/S28NVY6TGS2Z" target="_blank" rel="noopener noreferrer">Vérifier IBM sur Coursera ↗</a></div></div></section>
       </div>
-    </section>
-
-    <section class="section" aria-labelledby="lm-h">
-      <div class="container">
-        <h2 id="lm-h">Périmètre et limites</h2>
-        <div class="card">
-          <ul><li>Prototype éducatif en laboratoire local ; ni EDR de production ni défense zero-day certifiée.</li>
-<li>Les temps de restauration observés correspondent à des tests contrôlés et ne constituent pas une garantie.</li>
-<li>Groq Cloud est un service externe optionnel : ne pas envoyer de journaux sensibles.</li></ul>
-        </div>
-        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">Formation associée</h3>
-        <div class="notice">Lié aux cours IBM Ethical Hacking Capstone (S28NVY6TGS2Z) et Vanderbilt Prompt Engineering (V2WOAOUV7Z0G). <a class="owner-banner-link" href="https://coursera.org/verify/S28NVY6TGS2Z" target="_blank" rel="noopener noreferrer">Vérifier le certificat IBM sur Coursera</a></div>
-      </div>
-    </section>
+    </div>
   </main>
 
+  <div class="mobile-index" id="mobile-section-index" aria-label="Section index">
+    <button type="button" class="mobile-index-toggle" id="mobile-index-toggle" aria-expanded="false" aria-controls="mobile-index-panel" aria-label="Afficher l’index">
+      <span class="mobile-index-num" id="mobile-index-num">01</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+    </button>
+    <nav class="mobile-index-panel" id="mobile-index-panel" aria-label="Sections" hidden>
+      <div class="mobile-index-head"><span>INDEX DU PROJET</span><span>2027</span></div>
+      <ul class="mobile-index-list">
+        <li><a class="mobile-index-link is-active" href="#overview" data-rail-target="overview"><span class="rail-num">01</span><span>Objectif</span></a></li>
+        <li><a class="mobile-index-link" href="#arch" data-rail-target="arch"><span class="rail-num">02</span><span>Modules</span></a></li>
+        <li><a class="mobile-index-link" href="#boundary" data-rail-target="boundary"><span class="rail-num">03</span><span>Local vs Cloud</span></a></li>
+        <li><a class="mobile-index-link" href="#limits" data-rail-target="limits"><span class="rail-num">04</span><span>Limites</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
   <footer class="site-footer">
-    <div class="container footer-row">
-      <span>Projet éducatif indépendant par Ahmed Smaili.</span>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="https://ahmed-smail.me/fr/">Portfolio</a>
-        <a href="https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/ahmedsmaili09/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <div class="container">
+      <div class="v4-colophon-row">
+        <div>
+          <div class="v4-colophon-title"><span class="v4-colophon-mark">Ahmed Smaili</span><span>· Projet indépendant</span></div>
+          <p class="v4-colophon-sub">Lycée du roi Abdallah · Informatique et ingénierie · 2027</p>
+        </div>
+        <nav class="v4-colophon-links" aria-label="Footer">
+          <a href="https://ahmed-smail.me/fr/">Portfolio</a>
+          <a href="https://github.com/ahmedfsmaili2009-cmd/OmniVault-AI-Enterprise" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ahmedsmaili09/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="#hero">Haut de page ↑</a>
+        </nav>
+      </div>
+      <nav class="footer-projects-nav" aria-label="Sites de mes projets">
+        <p class="footer-projects-label">Sites de mes projets</p>
+        <ul class="footer-projects-list">
+          <li><a href="https://ahmed-smail.me/AegisMCP/fr/" dir="ltr">AegisMCP</a></li>
+          <li><a href="https://ahmed-smail.me/SecureVault-IEE/fr/" dir="ltr">SecureVault-IEE</a></li>
+          <li><a href="https://ahmed-smail.me/OmniVault-AI-Enterprise/fr/" dir="ltr" aria-current="page">OmniVault-AI-Enterprise</a></li>
+          <li><a href="https://ahmed-smail.me/Secure-Encryption-Tool/fr/" dir="ltr">Secure-Encryption-Tool</a></li>
+          <li><a href="https://ahmed-smail.me/Store-Sales-Retention-System/fr/" dir="ltr">StoreSalesDeck</a></li>
+        </ul>
       </nav>
     </div>
   </footer>
-  <script src="../assets/app.js" defer></script>
+
+  <div class="modal-backdrop" id="shot-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="shot-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" id="shot-modal-kicker" dir="ltr"></div>
+          <h3 class="modal-title" id="shot-modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="shot-close" aria-label="Fermer">×</button>
+      </div>
+      <div class="modal-body">
+        <img class="modal-certificate-image" id="shot-modal-img" src="" alt="">
+        <p id="shot-modal-cap" style="font-size:.93rem;color:var(--text-secondary);"></p>
+      </div>
+      <div class="modal-footer">
+        <div class="gallery-step" id="shot-step" hidden>
+          <button type="button" class="btn btn-secondary btn-sm" id="shot-prev">Précédent</button>
+          <span id="shot-count">1 / 1</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="shot-next">Suivant</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('shot-close').click()">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script id="gallery-data" type="application/json">[{"src": "../assets/omnivault-ai.png", "file": "main.py", "title": "Interface OmniVault-AI-Enterprise", "desc": "Espace de surveillance à 4 onglets et paramètres."}]</script>
+  <script src="../assets/main.js" defer></script>
 </body>
 </html>
